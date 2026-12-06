@@ -7,7 +7,7 @@
 
 To simulate the construction of cartesian 3D printer and to get in-depth knowledge of mechatronics of cartesian 3D printers.
 
-![Cartesian 3D Printer](images/cartesian_3d_printer.png)
+![Cartesian 3D Printer](cartesian_3d_printer.png)
 
 ## REQUIREMENTS:
 
@@ -24,7 +24,7 @@ To simulate the construction of cartesian 3D printer and to get in-depth knowled
 5. Further, when the correct part will be selected then it will get assembled with the previously selected part/parts.
 6. If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
 
-![X-Axis Assembly](images/x_axis_assembly.png)
+![X-Axis Assembly](x_axis_assembly.png)
 
 ### For Y-Axis Assembly
 
@@ -35,7 +35,7 @@ To simulate the construction of cartesian 3D printer and to get in-depth knowled
 5. Further, when the correct part will be selected then it will get assembled with the previously selected part/parts.
 6. If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
 
-![Y-Axis Assembly](images/y_axis_assembly.png)
+![Y-Axis Assembly](y_axis_assembly.png)
 
 ### For Z-Axis Assembly
 
@@ -46,7 +46,7 @@ To simulate the construction of cartesian 3D printer and to get in-depth knowled
 5. Further, when the correct part will be selected then it will get assembled with the previously selected part/parts.
 6. If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
 
-![Z-Axis Assembly](images/z_axis_assembly.png)
+![Z-Axis Assembly](z_axis_assembly.png)
 
 ### For Complete-Axis Assembly
 
@@ -57,21 +57,17 @@ To simulate the construction of cartesian 3D printer and to get in-depth knowled
 5. Further, when the correct part will be selected then it will get assembled with the previously selected part/parts.
 6. If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
 
-![Complete-Axis Assembly](images/complete_axis_assembly.png)
+![Complete-Axis Assembly](complete_axis_assembly.png)
 
 ## OUTPUT:
 
 ### Playing with Axes
 
-![Cartesian 3D Printer Output](images/cartesian_printer_output.png)
+![Cartesian 3D Printer Output](cartesian_printer_output.png)
 
-## NAME:
+## NAME:Ashwin Kumaran P
 
-Ashwin Kumaran P
-
-## REGISTER NUMBER:
-
-26004251
+## REGISTER NUMBER:26004251
 
 ## RESULT:
 
